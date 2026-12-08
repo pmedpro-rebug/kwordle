@@ -1,0 +1,9 @@
+{
+  "name": "kwordle",
+  "version": "1.0.0",
+  "description": "Kwordle: an invite-only daily five-letter word game with a leaderboard",
+  "main": "server.js",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
